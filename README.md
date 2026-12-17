@@ -1,10 +1,10 @@
 # COMPRESSA
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-compressa.vercel.app-2563eb?style=for-the-badge&logo=vercel&logoColor=white)](https://compressa.vercel.app)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Client--Side-10b981?style=for-the-badge)](https://compressa.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-compressa--cyan.vercel.app-2563eb?style=for-the-badge&logo=vercel&logoColor=white)](https://compressa-cyan.vercel.app)
+[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Client--Side-10b981?style=for-the-badge)](https://compressa-cyan.vercel.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate?style=for-the-badge)](LICENSE)
 
-**[Open Live App &rarr;](https://compressa.vercel.app)**
+**[Open Live App &rarr;](https://compressa-cyan.vercel.app)**
 
 **Optimize Smarter. Stay Private.**
 
