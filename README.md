@@ -1,5 +1,11 @@
 # COMPRESSA
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-compressa.vercel.app-2563eb?style=for-the-badge&logo=vercel&logoColor=white)](https://compressa.vercel.app)
+[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Client--Side-10b981?style=for-the-badge)](https://compressa.vercel.app)
+[![License: MIT](https://img.shields.io/badge/License-MIT-slate?style=for-the-badge)](LICENSE)
+
+**[Open Live App &rarr;](https://compressa.vercel.app)**
+
 **Optimize Smarter. Stay Private.**
 
 COMPRESSA is a fast, 100% client-side image and SVG optimization tool built for privacy and mobile-first workflows. All compression, resizing, metadata stripping, and vector minification happen directly inside your browser — your files never leave your device.
